@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>PROJEVOLT — Perfil Completo</title>
+  <style>
+    :root{--accent:#0a7b5a;--muted:#666}
+    body{font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; margin:0;color:#222;line-height:1.5}
+    header{background:linear-gradient(90deg,#072b20 0%, #0a7b5a 60%);color:#fff;padding:36px 20px}
+    .container{max-width:1100px;margin:0 auto;padding:24px}
+    h1,h2,h3{margin:0 0 12px}
+    .grid{display:grid;grid-template-columns:1fr 320px;gap:24px}
+    .card{background:#fff;border-radius:12px;padding:18px;box-shadow:0 6px 20px rgba(10,10,10,0.06)}
+    nav a{color:#fff;margin-right:18px;text-decoration:none;font-weight:600}
+    .services-list{display:flex;gap:12px;flex-wrap:wrap}
+    .service{background:linear-gradient(180deg,#f7fffb,#eefaf4);border:1px solid #e6f4ec;padding:12px 14px;border-radius:10px;font-weight:600;color:#05543b}
+    .meta{color:var(--muted);font-size:14px}
+    .contact p{margin:6px 0}
+    .stats{display:flex;gap:14px;flex-wrap:wrap}
+    .stat{background:#0a7b5a;color:#fff;padding:14px;border-radius:10px;min-width:120px;text-align:center}
+    footer{padding:28px 0;text-align:center;color:var(--muted);font-size:14px}
+    .cta{display:inline-block;background:var(--accent);color:#fff;padding:10px 16px;border-radius:10px;text-decoration:none;font-weight:700}
+    @media(max-width:900px){.grid{grid-template-columns:1fr} .container{padding:12px}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <nav>
+        <a href="#sobre">Sobre</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#portfolio">Portfólio</a>
+        <a href="#contato">Contato</a>
+        <a href="#legal">Dados Legais</a>
+      </nav>
+      <h1 style="margin-top:16px">PROJEVOLT ENERGIA SOLAR</h1>
+      <p class="meta">Soluções completas em energia solar fotovoltaica, aquecimento solar e eficiência energética — Porto Alegre / RS</p>
+    </div>
+  </header>
+
+  <main class="container" style="margin-top:18px">
+    <!-- Top: principais serviços -->
+    <section id="servicos" class="card" aria-labelledby="servicos-title">
+      <h2 id="servicos-title">Principais serviços</h2>
+      <div class="services-list" style="margin-top:12px">
+        <div class="service">Energia Solar Fotovoltaica (Residencial, Comercial, Industrial)</div>
+        <div class="service">Carregador para Veículo Elétrico (EV Charger)</div>
+        <div class="service">Piso Térmico (Cabo Calefator Elétrico)</div>
+        <div class="service">Aquecimento de Piscinas com Coletores Solares</div>
+        <div class="service">Projetos Personalizados, Homologação e Financiamento</div>
+      </div>
+      <p class="meta" style="margin-top:12px">Descrição curta: projetos chave na mão — projeto, homologação, financiamento, instalação e pós-venda com monitoramento.</p>
+    </section>
+
+    <div class="grid" style="margin-top:18px">
+      <section class="card">
+        <h2 id="sobre">Sobre a empresa</h2>
+        <p>PROJEVOLT ENERGIA SOLAR é uma empresa com sede em Porto Alegre/RS especializada em soluções fotovoltaicas e eficiência energética. Atua com projetos personalizados para residências, comércios e indústrias, além de serviços complementares como carregadores EV, aquecedores de piscina e pisos térmicos.</p>
+
+        <h3 style="margin-top:16px">Diferenciais</h3>
+        <ul>
+          <li>Equipe com engenheiros e técnicos qualificados</li>
+          <li>Uso de tecnologia e equipamentos de ponta</li>
+          <li>Atendimento personalizado e suporte pós-instalação</li>
+          <li>Opções de financiamento e orientação para economia imediata</li>
+        </ul>
+
+        <h3 style="margin-top:16px">Estatísticas públicas</h3>
+        <div class="stats" style="margin-top:8px">
+          <div class="stat"><div style="font-size:20px">235</div><div style="font-size:12px">Clientes instalados</div></div>
+          <div class="stat"><div style="font-size:20px">38</div><div style="font-size:12px">Municípios atendidos (RS)</div></div>
+          <div class="stat"><div style="font-size:20px">3.500</div><div style="font-size:12px">Módulos instalados</div></div>
+        </div>
+
+        <h3 style="margin-top:18px">Portfólio (exemplos)</h3>
+        <ul>
+          <li>Instalações residenciais de sistemas fotovoltaicos</li>
+          <li>Projetos comerciais e industriais</li>
+          <li>Sistemas de aquecimento de piscina com coletores</li>
+          <li>Instalação de carregadores para veículos elétricos</li>
+          <li>Pisos térmicos elétricos para conforto residencial</li>
+        </ul>
+
+        <h3 style="margin-top:18px">Depoimentos (amostra)</h3>
+        <blockquote style="border-left:4px solid #e6f4ec;padding-left:12px;color:var(--muted)">"Excelente trabalho! Ótimos profissionais. Faz mais de 1 ano que não me preocupo com a conta de energia elétrica!" — Cris Barbosa De Souza</blockquote>
+
+      </section>
+
+      <aside class="card contact" id="contato">
+        <h3>Contato & Localização</h3>
+        <p><strong>Endereço:</strong><br>R. Dr. Salvador França, 1246<br>Jardim Botânico, Porto Alegre - RS<br>CEP: 90690-000</p>
+        <p><strong>Telefone:</strong><br>(51) 98427-6454</p>
+        <p><strong>Email:</strong><br><a href="mailto:contato@projevolt.com">contato@projevolt.com</a></p>
+        <p><strong>WhatsApp:</strong><br>+55 51 98427-6454</p>
+        <p><strong>Simule sua energia:</strong><br><a class="cta" href="https://www.projevolt.com/">Simular agora</a></p>
+
+        <h4 style="margin-top:16px">Horário (informal)</h4>
+        <p class="meta">Verificar no site ou ligar para confirmar atendimento.</p>
+
+        <h4 style="margin-top:12px">Redes sociais</h4>
+        <p class="meta">Facebook / Instagram / Blog — consulte links oficiais no rodapé do site.</p>
+      </aside>
+    </div>
+
+    <section class="card" style="margin-top:18px" id="legal">
+      <h2>Dados legais (públicos)</h2>
+      <p><strong>Razão social:</strong> PROJEVOLT ENERGIA SOLAR LTDA</p>
+      <p><strong>CNPJ:</strong> 22.012.162/0001-82</p>
+      <p><strong>Quadro societário (conforme registros públicos):</strong><br>
+        Vagner Silva Marques — Sócio‑Administrador<br>
+        Tiago Abreu Gonçalves — Sócio‑Administrador
+      </p>
+      <p class="meta">Fonte dos dados: consulta pública a registros de CNPJ e ao site oficial.</p>
+    </section>
+
+    <section class="card" style="margin-top:18px">
+      <h2>Observações e instruções</h2>
+      <ul>
+        <li>Este ficheiro reúne informações públicas coletadas no site oficial da PROJEVOLT e em bases públicas de CNPJ.</li>
+        <li>Para documentos oficiais (certidões, contrato social, alteração de sócios) consulte os órgãos oficiais (Receita Federal, Junta Comercial).</li>
+        <li>Se desejar, posso gerar uma versão em PDF pronta para impressão ou um e‑mail de apresentação profissional usando estas informações.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <small>Dados coletados do site oficial e registros públicos. © PROJEVOLT ENERGIA SOLAR</small>
+    </div>
+  </footer>
+</body>
+</html>
